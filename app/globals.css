@@ -7,3 +7,5 @@ html{scroll-behavior:smooth}body{background:#fff;color:#111}
 .field{@apply w-full rounded-lg p-3 text-ink}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (prefers-reduced-motion:no-preference){.enter{animation:enter .7s ease both}}
+@keyframes enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}

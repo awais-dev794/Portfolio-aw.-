@@ -1,5 +1,4 @@
 "use client";
-import { motion, MotionConfig } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useState, FormEvent } from "react";
 import { me } from "./data";
@@ -20,7 +19,7 @@ export function Nav() {
 }
 
 export function Enter({ children }: { children: React.ReactNode }) {
-  return <MotionConfig reducedMotion="user"><motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7 }}>{children}</motion.div></MotionConfig>;
+  return <div className="enter">{children}</div>;
 }
 
 export function ContactForm() {
