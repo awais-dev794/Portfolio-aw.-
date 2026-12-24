@@ -1,0 +1,4 @@
+{"name":"awais-portfolio","private":true,
+"scripts":{"dev":"next dev","build":"next build","start":"next start"},
+"dependencies":{"next":"15.5.9","react":"19.2.3","react-dom":"19.2.3","framer-motion":"12.23.0","lucide-react":"0.460.0"},
+"devDependencies":{"typescript":"5.7.3","@types/react":"19.0.8","@types/node":"22.10.0","tailwindcss":"3.4.17","postcss":"8.5.1","autoprefixer":"10.4.20"}}

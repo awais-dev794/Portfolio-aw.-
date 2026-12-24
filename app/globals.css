@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{background:#fff;color:#111}
+@layer components{
+.wrap{@apply mx-auto max-w-6xl px-6}
+.h2{@apply text-4xl font-extrabold tracking-tight md:text-5xl}
+.btn{@apply inline-block rounded-full bg-red px-6 py-3 font-semibold text-white transition hover:opacity-85}
+.field{@apply w-full rounded-lg p-3 text-ink}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
